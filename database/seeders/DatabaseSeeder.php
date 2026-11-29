@@ -243,5 +243,7 @@ Staff: screens and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
